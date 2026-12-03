@@ -1,0 +1,9 @@
+Timestamp,Source,EventType,User,Description
+2026-11-20 08:55:10,Security.evtx,Logon,student,Successful logon (4624)
+2026-11-20 09:02:31,Registry,USB Connected,student,Practice USB drive inserted
+2026-11-20 09:04:02,MFT,File Created,student,E:\notes.pdf created
+2026-11-20 09:05:47,Prefetch,Program Run,student,WINRAR.EXE executed
+2026-11-20 09:06:20,MFT,File Created,student,C:\Users\student\backup.rar created
+2026-11-20 09:09:55,Browser History,URL Visit,student,https://example.com/upload
+2026-11-20 09:12:03,MFT,File Deleted,student,C:\Users\student\backup.rar deleted
+2026-11-20 09:15:40,Security.evtx,Logoff,student,Logoff (4634)
